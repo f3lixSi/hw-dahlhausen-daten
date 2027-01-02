@@ -1,0 +1,437 @@
+{
+ "version": "V1",
+ "erstellt": "2027-01-02",
+ "features": [
+  "Hattingen",
+  "Wetter",
+  "Herdecke",
+  "Witten",
+  "Froendenberg",
+  "Meschede",
+  "Hohenlimburg",
+  "d3_Hattingen",
+  "d3_Witten",
+  "d3_Wetter",
+  "d3_Hohenlimburg"
+ ],
+ "steigt_def_cm_3h": 5,
+ "fit": "CAMELS-DE-1h bis 2018, Test 2020-2024",
+ "leads": {
+  "3": {
+   "intercept": 0.3805124354411529,
+   "coef": {
+    "Hattingen": 0.7291322745930948,
+    "Wetter": 0.2813082064545106,
+    "Herdecke": 0.01793470382083581,
+    "Witten": -0.007338083060299557,
+    "Froendenberg": -0.0005345834305073483,
+    "Meschede": -0.05186974694346625,
+    "Hohenlimburg": -0.007491915750397069,
+    "d3_Hattingen": 0.0836900901765049,
+    "d3_Witten": 0.08025831540507629,
+    "d3_Wetter": 0.36991445435809733,
+    "d3_Hohenlimburg": 0.19730934449342982
+   },
+   "nse_test": 0.9976
+  },
+  "6": {
+   "intercept": 0.41634578089227714,
+   "coef": {
+    "Hattingen": 0.6173959629648792,
+    "Wetter": 0.22472514987057662,
+    "Herdecke": 0.08914198780134266,
+    "Witten": -0.02329696436040559,
+    "Froendenberg": 0.11201876240613254,
+    "Meschede": -0.037618178902495816,
+    "Hohenlimburg": 0.15964892958464627,
+    "d3_Hattingen": 0.15629359107685323,
+    "d3_Witten": 0.06834405738074312,
+    "d3_Wetter": 0.6364120655903219,
+    "d3_Hohenlimburg": 0.7779087683387192
+   },
+   "nse_test": 0.9929
+  },
+  "12": {
+   "intercept": 1.0898115738074456,
+   "coef": {
+    "Hattingen": 0.5126212994046759,
+    "Wetter": 0.10726310636647396,
+    "Herdecke": 0.10297808505092333,
+    "Witten": -0.022736644188021824,
+    "Froendenberg": 0.260280101657553,
+    "Meschede": 0.10244727821622866,
+    "Hohenlimburg": 0.4463689057811136,
+    "d3_Hattingen": 0.373090011133371,
+    "d3_Witten": 0.07669661672584777,
+    "d3_Wetter": 0.8438490773436343,
+    "d3_Hohenlimburg": 1.737617091428561
+   },
+   "nse_test": 0.9675
+  }
+ },
+ "band": [
+  {
+   "lead": 3,
+   "zustand": "steigt",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.943,
+   "f_hi": 1.2767,
+   "n": 127,
+   "abdeckung_2020_24": 95
+  },
+  {
+   "lead": 3,
+   "zustand": "steigt",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.8742,
+   "f_hi": 1.1747,
+   "n": 10245,
+   "abdeckung_2020_24": 89
+  },
+  {
+   "lead": 3,
+   "zustand": "steigt",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.9126,
+   "f_hi": 1.0883,
+   "n": 3504,
+   "abdeckung_2020_24": 90
+  },
+  {
+   "lead": 3,
+   "zustand": "steigt",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.9568,
+   "f_hi": 1.0641,
+   "n": 1479,
+   "abdeckung_2020_24": 93
+  },
+  {
+   "lead": 3,
+   "zustand": "steigt",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9654,
+   "f_hi": 1.0333,
+   "n": 429,
+   "abdeckung_2020_24": 89
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.9034,
+   "f_hi": 1.1214,
+   "n": 3755,
+   "abdeckung_2020_24": 96
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.8946,
+   "f_hi": 1.0992,
+   "n": 75195,
+   "abdeckung_2020_24": 91
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.952,
+   "f_hi": 1.0461,
+   "n": 17311,
+   "abdeckung_2020_24": 89
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.9638,
+   "f_hi": 1.0415,
+   "n": 5535,
+   "abdeckung_2020_24": 92
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9742,
+   "f_hi": 1.0265,
+   "n": 992,
+   "abdeckung_2020_24": 88
+  },
+  {
+   "lead": 3,
+   "zustand": "sonst",
+   "klasse": ">MHQ",
+   "q_von": 562,
+   "q_bis": null,
+   "f_lo": 0.9844,
+   "f_hi": 1.0445,
+   "n": 210,
+   "abdeckung_2020_24": 25
+  },
+  {
+   "lead": 6,
+   "zustand": "steigt",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.9155,
+   "f_hi": 1.4867,
+   "n": 127,
+   "abdeckung_2020_24": 85
+  },
+  {
+   "lead": 6,
+   "zustand": "steigt",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.7712,
+   "f_hi": 1.2305,
+   "n": 10183,
+   "abdeckung_2020_24": 87
+  },
+  {
+   "lead": 6,
+   "zustand": "steigt",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.8493,
+   "f_hi": 1.1707,
+   "n": 3486,
+   "abdeckung_2020_24": 88
+  },
+  {
+   "lead": 6,
+   "zustand": "steigt",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.9105,
+   "f_hi": 1.1569,
+   "n": 1524,
+   "abdeckung_2020_24": 91
+  },
+  {
+   "lead": 6,
+   "zustand": "steigt",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9353,
+   "f_hi": 1.0974,
+   "n": 449,
+   "abdeckung_2020_24": 93
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.8912,
+   "f_hi": 1.2317,
+   "n": 3468,
+   "abdeckung_2020_24": 96
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.8589,
+   "f_hi": 1.1512,
+   "n": 75657,
+   "abdeckung_2020_24": 90
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.9227,
+   "f_hi": 1.0889,
+   "n": 17159,
+   "abdeckung_2020_24": 89
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.9252,
+   "f_hi": 1.0845,
+   "n": 5563,
+   "abdeckung_2020_24": 94
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9513,
+   "f_hi": 1.0487,
+   "n": 969,
+   "abdeckung_2020_24": 91
+  },
+  {
+   "lead": 6,
+   "zustand": "sonst",
+   "klasse": ">MHQ",
+   "q_von": 562,
+   "q_bis": null,
+   "f_lo": 0.9801,
+   "f_hi": 1.0616,
+   "n": 182,
+   "abdeckung_2020_24": 50
+  },
+  {
+   "lead": 12,
+   "zustand": "steigt",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.896,
+   "f_hi": 1.823,
+   "n": 110,
+   "abdeckung_2020_24": 100
+  },
+  {
+   "lead": 12,
+   "zustand": "steigt",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.7005,
+   "f_hi": 1.3107,
+   "n": 10075,
+   "abdeckung_2020_24": 89
+  },
+  {
+   "lead": 12,
+   "zustand": "steigt",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.6648,
+   "f_hi": 1.3193,
+   "n": 3505,
+   "abdeckung_2020_24": 88
+  },
+  {
+   "lead": 12,
+   "zustand": "steigt",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.8207,
+   "f_hi": 1.3824,
+   "n": 1594,
+   "abdeckung_2020_24": 93
+  },
+  {
+   "lead": 12,
+   "zustand": "steigt",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9017,
+   "f_hi": 1.2655,
+   "n": 465,
+   "abdeckung_2020_24": 86
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": "<MNQ",
+   "q_von": 0,
+   "q_bis": 18.8,
+   "f_lo": 0.8681,
+   "f_hi": 1.5638,
+   "n": 2925,
+   "abdeckung_2020_24": 96
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": "MNQ-MQ",
+   "q_von": 18.8,
+   "q_bis": 70.8,
+   "f_lo": 0.788,
+   "f_hi": 1.2651,
+   "n": 76630,
+   "abdeckung_2020_24": 90
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": "MQ-150",
+   "q_von": 70.8,
+   "q_bis": 150,
+   "f_lo": 0.8561,
+   "f_hi": 1.2075,
+   "n": 16804,
+   "abdeckung_2020_24": 90
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": "150-300",
+   "q_von": 150,
+   "q_bis": 300,
+   "f_lo": 0.8703,
+   "f_hi": 1.1516,
+   "n": 5596,
+   "abdeckung_2020_24": 93
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": "300-MHQ",
+   "q_von": 300,
+   "q_bis": 562,
+   "f_lo": 0.9015,
+   "f_hi": 1.1307,
+   "n": 899,
+   "abdeckung_2020_24": 96
+  },
+  {
+   "lead": 12,
+   "zustand": "sonst",
+   "klasse": ">MHQ",
+   "q_von": 562,
+   "q_bis": null,
+   "f_lo": 0.9304,
+   "f_hi": 1.0363,
+   "n": 144,
+   "abdeckung_2020_24": 61
+  }
+ ]
+}
